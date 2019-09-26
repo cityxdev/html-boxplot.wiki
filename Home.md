@@ -1,6 +1,9 @@
 ## Example:
 ![example gif](https://raw.githubusercontent.com/cityxdev/html-boxplot/master/html-boxplot.gif)
 
+(in mobile devices, hovering falls back to tapping)
+
+
 ## Usage:
 
 ```javascript
