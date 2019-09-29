@@ -9,12 +9,13 @@
 ```javascript
 let bp = new org.cityxdev.boxplot.BoxPlot({
     values:{//mandatory
-        min: ___MIN___,//optional
-        p25: ___PERCENTILE_25___,//mandatory Q1
-        p50: ___PERCENTILE_50___,//mandatory Q2 - median
-        p75: ___PERCENTILE_75___,//mandatory Q3
-        max: ___MAX___,//optional,
-        decimalPlaces:___DECIMAL_PLACES_FOR_LEGEND___//optional
+        data:[...],//optional
+        min: ___MIN___,//optional if data is not defined. ignored otherwise
+        p25: ___PERCENTILE_25___,//Q1 - mandatory if data is not defined. ignored otherwise
+        p50: ___PERCENTILE_50___,//median - mandatory if data is not defined. ignored otherwise
+        p75: ___PERCENTILE_75___,//Q3 - mandatory if data is not defined. ignored otherwise
+        max: ___MAX___,//optional if data is not defined. ignored otherwise
+        decimalPlaces:___DECIMAL_PLACES_FOR_LEGEND___//optional. default=2
     },
     $target:$('___SELECTOR___'),//mandatory jQuery element
     style:{ //optional
